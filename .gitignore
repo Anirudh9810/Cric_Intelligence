@@ -1,0 +1,5 @@
+.env
+.venv
+__pycache__
+cric_intelligence.log
+.vscode
